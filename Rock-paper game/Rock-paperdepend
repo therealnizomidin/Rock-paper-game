@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1756923519 source:c:\users\hp\downloads\c code\rain rate\main.c
+	<stdio.h>
+	<stdlib.h>
+	<time.h>
+
